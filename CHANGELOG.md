@@ -1,3 +1,13 @@
+## [26.0.13](https://github.com/anolilab/workflows/compare/v26.0.12...v26.0.13) (2026-12-03)
+
+### Bug Fixes
+
+* **deps:** update patch updates ([#596](https://github.com/anolilab/workflows/issues/596)) ([4aa2dad](https://github.com/anolilab/workflows/commit/4aa2dadf85fe5ac2b101d2e6a1bd89a6bc36cb89))
+
+### Miscellaneous Chores
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#598](https://github.com/anolilab/workflows/issues/598)) ([11fee55](https://github.com/anolilab/workflows/commit/11fee55a2c8f364c27a32a23f12cbd340a027022))
+
 ## [26.0.12](https://github.com/anolilab/workflows/compare/v26.0.11...v26.0.12) (2026-11-27)
 
 ### Bug Fixes
