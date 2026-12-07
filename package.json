@@ -14,7 +14,7 @@
         "@commitlint/cli": "^21.3.0",
         "@commitlint/config-conventional": "^21.3.0",
         "@secretlint/secretlint-rule-preset-recommend": "^13.1.0",
-        "commitizen": "^4.3.2",
+        "commitizen": "^5.0.2",
         "conventional-changelog-conventionalcommits": "9.3.1",
         "cross-env": "^10.1.0",
         "husky": "^9.1.7",
