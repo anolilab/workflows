@@ -10,6 +10,11 @@ minimumReleaseAgeExclude:
   - brace-expansion@1.1.16 || 5.0.8
   - js-yaml@5.2.2
 overrides:
+  # commitizen pulls glob@7 and minimatch@3, both with advisories and no patched release on
+  # those lines. Nothing here runs commitizen: @anolilab/commitlint-config only lists it for
+  # its optional `git cz` prompt.
+  '@anolilab/commitlint-config>commitizen': '-'
+  '@anolilab/commitlint-config>cz-conventional-changelog': '-'
   brace-expansion@<1.1.16: ^5.0.13
   brace-expansion@<=5.0.7: ^5.0.13
   fast-uri@<=3.1.0: ^4.2.4
@@ -33,9 +38,3 @@ auditConfig:
     # braces stack exhaustion (GHSA-vfj7-8cjw-p6xm) has no patched release: the
     # advisory covers <=3.0.3 and 3.0.3 is the latest published version.
     - GHSA-vfj7-8cjw-p6xm
-    # minimatch glob-parts amplification (GHSA-g3hv-75wg-m249) reaches us only
-    # through commitizen -> glob@7, which calls `minimatch(path, options)` and
-    # needs minimatch ^3. The patched line is 11.x with no 3.x backport, and
-    # overriding glob 7 onto minimatch 11 breaks that call. Dev-only, in a repo
-    # that publishes nothing to npm.
-    - GHSA-g3hv-75wg-m249
