@@ -1,3 +1,17 @@
+## [26.1.0](https://github.com/anolilab/workflows/compare/v26.0.13...v26.1.0) (2026-12-14)
+
+### Features
+
+* **step:** add renovate-runtime-catalogs ([#602](https://github.com/anolilab/workflows/issues/602)) ([6ce5912](https://github.com/anolilab/workflows/commit/6ce5912752264b115c8e098cb84b2eb48604b393))
+
+### Bug Fixes
+
+* **deps:** drop commitizen to clear the glob advisory blocking releases ([#607](https://github.com/anolilab/workflows/issues/607)) ([e5ebbd6](https://github.com/anolilab/workflows/commit/e5ebbd63bcca77a6ae72d27fab81e4bb51ec24a3))
+* **deps:** update commitlint monorepo to ^21.3.0 ([#597](https://github.com/anolilab/workflows/issues/597)) ([17da96a](https://github.com/anolilab/workflows/commit/17da96a415bcd826c67110bfc21550acf90d7f7a))
+* **deps:** update dependency prettier to ^3.10.2 ([#599](https://github.com/anolilab/workflows/issues/599)) ([df30dfe](https://github.com/anolilab/workflows/commit/df30dfe70c5b641855cee04caf0da6bde068c40a))
+* **deps:** update dependency undici@<6.23.0 to ^7.30.3 ([#600](https://github.com/anolilab/workflows/issues/600)) ([665cffd](https://github.com/anolilab/workflows/commit/665cffd95a8e86bc2dde2362db81e3107d3e4414))
+* **deps:** update github-actions ([#589](https://github.com/anolilab/workflows/issues/589)) ([5630044](https://github.com/anolilab/workflows/commit/5630044d1320f4c0e6a8efb47656d2c069a15fe4))
+
 ## [26.0.13](https://github.com/anolilab/workflows/compare/v26.0.12...v26.0.13) (2026-12-03)
 
 ### Bug Fixes
