@@ -1,0 +1,37 @@
+name: "Renovate runtime catalogs"
+description: "Keep a Renovate preset that marks major updates of runtime pnpm catalog entries as breaking changes."
+
+inputs:
+    mode:
+        description: "`check` fails when the preset is missing or stale, `write` regenerates it."
+        required: false
+        default: "check"
+    output:
+        description: "Path of the generated preset, relative to cwd."
+        required: false
+        default: ".github/renovate/runtime-catalogs.json"
+    include-private:
+        description: "Also count packages with `private: true`, for repositories that release private packages."
+        required: false
+        default: "false"
+    cwd:
+        description: "Workspace root."
+        required: false
+        default: "."
+
+runs:
+    using: "composite"
+    steps:
+        - name: "Sync the runtime catalog preset"
+          shell: "bash"
+          working-directory: "${{ inputs.cwd }}"
+          env:
+              INPUT_MODE: "${{ inputs.mode }}"
+              INPUT_OUTPUT: "${{ inputs.output }}"
+              INPUT_INCLUDE_PRIVATE: "${{ inputs.include-private }}"
+          run: |
+              args=(--mode "$INPUT_MODE" --output "$INPUT_OUTPUT")
+              if [ "$INPUT_INCLUDE_PRIVATE" = "true" ]; then
+                  args+=(--include-private)
+              fi
+              node "$GITHUB_ACTION_PATH/sync.mjs" "${args[@]}"
