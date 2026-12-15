@@ -289,7 +289,7 @@ jobs:
                   EMAIL: "github-actions[bot]@users.noreply.github.com"
 
             - name: "jactionlint"
-              uses: "jdx/jactionlint@1342457921f4894b882889c5beaa42ff39d417e4" # v2.7.0
+              uses: "jdx/jactionlint@78d575f30adb2ba976bff105df28d1c152f2b14e" # v2.7.1
               with:
                   profile: "${{ inputs.actionlint_profile || 'correctness' }}"
 
@@ -314,7 +314,7 @@ jobs:
                   persist-credentials: false
 
             - name: "Install Rust toolchain"
-              uses: "oxc-project/setup-rust@12a52e3caf7bac9d8b9ca550a82c425ed6343aee" # v1.0.18
+              uses: "oxc-project/setup-rust@4dc431aba28c370e3e1d46d888304ed8fa0b8682" # v1.0.19
               with:
                   components: "rustfmt"
                   restore-cache: false
