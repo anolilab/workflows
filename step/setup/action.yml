@@ -7,7 +7,7 @@ inputs:
         required: false
         default: "."
     enable-corepack:
-        description: "Enable corepack"
+        description: "Enable Corepack when available (Node.js 25+ no longer bundles it; pnpm is installed separately)"
         required: false
         default: "true"
     enable-nx-cache:
