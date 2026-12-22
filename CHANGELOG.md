@@ -1,3 +1,26 @@
+## [26.1.1](https://github.com/anolilab/workflows/compare/v26.1.0...v26.1.1) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dependencies and actions, clear audit findings ([#618](https://github.com/anolilab/workflows/issues/618)) ([945d85d](https://github.com/anolilab/workflows/commit/945d85d760def79bee0fcac6bb032cdf9d3f1d09))
+* **deps:** update dependency @anolilab/semantic-release-preset to ^13.4.41 ([#613](https://github.com/anolilab/workflows/issues/613)) ([90bd48d](https://github.com/anolilab/workflows/commit/90bd48d774b0f67cc5a96deab3d7bde6e67a55f0))
+* **deps:** update dependency prettier to ^3.10.3 ([#610](https://github.com/anolilab/workflows/issues/610)) ([86e13f0](https://github.com/anolilab/workflows/commit/86e13f0cb765b35b10a83d12a64f60854212377f))
+* **deps:** update dependency undici@<6.23.0 to ^7.30.5 ([#603](https://github.com/anolilab/workflows/issues/603)) ([9ff74b9](https://github.com/anolilab/workflows/commit/9ff74b93c18153ffe71e5177d11ad8cd2d1d8516))
+* **deps:** update github-actions ([#604](https://github.com/anolilab/workflows/issues/604)) ([9594058](https://github.com/anolilab/workflows/commit/9594058a1854c67585381a4d30ca94d520ef2c27))
+* **deps:** update github-actions ([#611](https://github.com/anolilab/workflows/issues/611)) ([ef1f66a](https://github.com/anolilab/workflows/commit/ef1f66a0d4a6c20ae8f7755b6efaafdf6c9aa871))
+* **deps:** update github-actions ([#619](https://github.com/anolilab/workflows/issues/619)) ([9cb4107](https://github.com/anolilab/workflows/commit/9cb410780d41c3598848edfd55be8877702e5a0a))
+* **deps:** update marocchino/sticky-pull-request-comment action to v4.0.2 ([#612](https://github.com/anolilab/workflows/issues/612)) ([172899a](https://github.com/anolilab/workflows/commit/172899a944eb19ce528d6fe7d25103ca8515b163))
+* **deps:** update minor updates ([#592](https://github.com/anolilab/workflows/issues/592)) ([99a6665](https://github.com/anolilab/workflows/commit/99a666586ce31bb6c73cda363fa11f204e63961e))
+
+### Miscellaneous Chores
+
+* **deps:** update dependency secretlint to v14 ([#606](https://github.com/anolilab/workflows/issues/606)) ([316cedf](https://github.com/anolilab/workflows/commit/316cedf1fe97f4336c6b11812881189181917549))
+
+### Continuous Integration
+
+* **deps:** update crazy-max/ghaction-github-labeler action to v7 ([#608](https://github.com/anolilab/workflows/issues/608)) ([0ae8dfe](https://github.com/anolilab/workflows/commit/0ae8dfe11c1c0790a8f2df985b2863127cd317ca))
+* **deps:** update marocchino/sticky-pull-request-comment action to v4 ([#609](https://github.com/anolilab/workflows/issues/609)) ([eec7ece](https://github.com/anolilab/workflows/commit/eec7ece0dc766397d0eab35a75260e70aa720080))
+
 ## [26.1.0](https://github.com/anolilab/workflows/compare/v26.0.13...v26.1.0) (2026-12-14)
 
 ### Features
