@@ -4,10 +4,6 @@ The `cleanup-branch-cache` reusable action is located at [`./workflow/cleanup-br
 
 The `cleanup-branch-cache` GitHub Action automatically cleans all cache key if a branch is closed.
 
-This reusable action depends on the following actions:
-
-- [checkout](https://github.com/marketplace/actions/checkout)
-
 ## Inputs
 
 The action has the following inputs:
@@ -29,10 +25,13 @@ on: # yamllint disable-line rule:truthy
     pull_request:
         types:
             - "closed"
-    workflow_dispatch: # yamllint disable-line rule:empty-values
+
+permissions: {}
 
 jobs:
     cleanup-branch-cache:
+        permissions:
+            actions: "write" # to delete the caches of the closed branch
         uses: "anolilab/workflows/.github/workflows/cleanup-branch-cache.yml@main"
         with:
             target-repo: "anolilab/workflows"

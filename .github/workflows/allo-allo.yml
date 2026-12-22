@@ -48,6 +48,7 @@ jobs:
         if: "github.repository == inputs.target-repo"
         name: "The welcome bot"
         runs-on: "ubuntu-latest"
+        timeout-minutes: 5
 
         steps:
             - name: "Harden Runner"
@@ -65,6 +66,7 @@ jobs:
     comment_on_merged_pull_request:
         if: "github.event.pull_request.merged == true"
         runs-on: "ubuntu-latest"
+        timeout-minutes: 5
         steps:
             - name: "Harden the runner (Audit all outbound calls)"
               uses: "step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c" # v2.24.1
