@@ -184,13 +184,13 @@ settings:
 overrides:
   '@anolilab/commitlint-config>commitizen': '-'
   '@anolilab/commitlint-config>cz-conventional-changelog': '-'
-  brace-expansion@<1.1.16: ^5.1.4
-  brace-expansion@<=5.0.7: ^5.1.4
+  brace-expansion@<1.1.16: ^5.1.6
+  brace-expansion@<=5.0.7: ^5.1.6
   fast-uri@<=3.1.0: ^4.2.4
   fast-uri@<=3.1.1: ^4.2.4
   handlebars@<=4.7.9: '>=4.7.10'
-  js-yaml@<=4.1.1: '>=5.6.0'
-  js-yaml@>=5.0.0 <=5.2.1: ^5.6.0
+  js-yaml@<=4.1.1: '>=5.6.1'
+  js-yaml@>=5.0.0 <=5.2.1: ^5.6.1
   lodash@<=4.17.23: ^4.17.24
   lodash@>=4.0.0 <=4.17.22: ^4.18.1
   lodash@>=4.0.0 <=4.17.23: ^4.17.24
@@ -1249,6 +1249,10 @@ packages:
 
   js-yaml@5.6.0:
     resolution: {integrity: sha512-fF1WnlbTX3gxmLf3gjj8qXnXFVMA1E7UcYQeUhI+FwyvAVE5kxaGqJWBIqBVyyxItIGfo3wU3xRzBJxR6iSG1g==}
+    hasBin: true
+
+  js-yaml@5.6.1:
+    resolution: {integrity: sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==}
     hasBin: true
 
   json-parse-better-errors@1.0.2:
@@ -2780,7 +2784,7 @@ snapshots:
     dependencies:
       env-paths: 2.2.1
       import-fresh: 3.3.1
-      js-yaml: 5.6.0
+      js-yaml: 5.6.1
       parse-json: 5.2.0
 
   cross-env@10.1.0:
@@ -3090,6 +3094,10 @@ snapshots:
   js-tokens@4.0.0: {}
 
   js-yaml@5.6.0:
+    dependencies:
+      argparse: 3.0.3
+
+  js-yaml@5.6.1:
     dependencies:
       argparse: 3.0.3
 
