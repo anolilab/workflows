@@ -85,7 +85,13 @@ runs:
           if: "inputs.enable-corepack == 'true'"
           shell: "bash"
           working-directory: "${{ inputs.cwd }}"
-          run: "corepack enable"
+          # Node.js 25+ no longer bundles Corepack; pnpm comes from pnpm/setup below.
+          run: |
+              if command -v corepack > /dev/null; then
+                  corepack enable
+              else
+                  echo "::notice::Corepack is not bundled with $(node --version); skipping"
+              fi
 
         - name: "Setup pnpm"
           # Native pnpm binary: no bootstrap-then-self-update step on Windows.
