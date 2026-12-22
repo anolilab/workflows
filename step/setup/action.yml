@@ -7,7 +7,7 @@ inputs:
         required: false
         default: "."
     enable-corepack:
-        description: "Enable corepack"
+        description: "Enable Corepack when available (Node.js 25+ no longer bundles it; pnpm is installed separately)"
         required: false
         default: "true"
     enable-nx-cache:
@@ -78,7 +78,13 @@ runs:
           if: "inputs.enable-corepack == 'true'"
           shell: "bash"
           working-directory: "${{ inputs.cwd }}"
-          run: "corepack enable"
+          # Node.js 25+ no longer bundles Corepack; pnpm comes from pnpm/setup below.
+          run: |
+              if command -v corepack > /dev/null; then
+                  corepack enable
+              else
+                  echo "::notice::Corepack is not bundled with $(node --version); skipping"
+              fi
 
         - name: "Setup pnpm"
           # pnpm/setup installs pnpm v11+ as the self-contained native binary, so Windows

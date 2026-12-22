@@ -57,7 +57,7 @@ jobs:
               id: "setup"
               uses: "./step/node"
               with:
-                  node-version: "24.x"
+                  node-version: "26.x"
                   cache-prefix: "semantic-release"
 
             - name: "Semantic Release"

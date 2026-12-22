@@ -43,12 +43,12 @@ on: # yamllint disable-line rule:truthy
                 type: "boolean"
                 default: true
             lint_actionlint:
-                description: "Run jactionlint (jdx/jactionlint) against .github/workflows/."
+                description: "Run arbitre (jdx/arbitre, formerly jactionlint) against .github/workflows/."
                 required: false
                 type: "boolean"
                 default: true
             actionlint_profile:
-                description: "jactionlint rule profile: correctness (actionlint parity), default or pedantic."
+                description: "arbitre rule profile: correctness (actionlint parity), default or pedantic."
                 required: false
                 type: "string"
                 default: "correctness"
@@ -288,8 +288,8 @@ jobs:
                   GIT_AUTHOR_NAME: "GitHub Actions Shell"
                   EMAIL: "github-actions[bot]@users.noreply.github.com"
 
-            - name: "jactionlint"
-              uses: "jdx/jactionlint@a802612e0846e690cda57bfdd3113b53cf4683a2" # v2.7.2
+            - name: "arbitre"
+              uses: "jdx/arbitre@e96132ce6c8d7f0053b56b652f86d8b5ae3e8ef5" # v3.1.0
               with:
                   profile: "${{ inputs.actionlint_profile || 'correctness' }}"
 

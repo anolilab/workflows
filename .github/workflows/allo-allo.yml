@@ -48,6 +48,7 @@ jobs:
         if: "github.repository == inputs.target-repo"
         name: "The welcome bot"
         runs-on: "ubuntu-latest"
+        timeout-minutes: 5
 
         steps:
             - name: "Harden Runner"
@@ -58,13 +59,14 @@ jobs:
             - name: "Welcome"
               uses: "actions/first-interaction@1c4688942c71f71d4f5502a26ea67c331730fa4d" # v3.1.0
               with:
-                  repo-token: "${{ secrets.GITHUB_TOKEN }}"
+                  repo_token: "${{ secrets.GITHUB_TOKEN }}"
                   issue_message: "${{ inputs.issue-welcome }}"
                   pr_message: "${{ inputs.pr-welcome }}"
 
     comment_on_merged_pull_request:
         if: "github.event.pull_request.merged == true"
         runs-on: "ubuntu-latest"
+        timeout-minutes: 5
         steps:
             - name: "Harden the runner (Audit all outbound calls)"
               uses: "step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c" # v2.24.1
