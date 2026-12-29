@@ -1,3 +1,9 @@
+## [26.1.2](https://github.com/anolilab/workflows/compare/v26.1.1...v26.1.2) (2026-12-29)
+
+### Bug Fixes
+
+* **deps:** update github-actions ([#625](https://github.com/anolilab/workflows/issues/625)) ([1736da8](https://github.com/anolilab/workflows/commit/1736da8be9e8189c31563a4caf36384712917ad4))
+
 ## [26.1.1](https://github.com/anolilab/workflows/compare/v26.1.0...v26.1.1) (2026-12-22)
 
 ### Bug Fixes
