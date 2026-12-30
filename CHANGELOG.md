@@ -1,3 +1,9 @@
+## [26.1.3](https://github.com/anolilab/workflows/compare/v26.1.2...v26.1.3) (2026-12-30)
+
+### Bug Fixes
+
+* **deps:** update pnpm to v12.31.0 ([#621](https://github.com/anolilab/workflows/issues/621)) ([cd6225f](https://github.com/anolilab/workflows/commit/cd6225f9033a796eb3eca4016215631ebf04de9d))
+
 ## [26.1.2](https://github.com/anolilab/workflows/compare/v26.1.1...v26.1.2) (2026-12-29)
 
 ### Bug Fixes
