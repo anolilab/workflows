@@ -1,3 +1,9 @@
+## [26.1.4](https://github.com/anolilab/workflows/compare/v26.1.3...v26.1.4) (2026-12-31)
+
+### Bug Fixes
+
+* **deps:** update dependency secretlint to v15.4.0 ([#626](https://github.com/anolilab/workflows/issues/626)) ([fcad68f](https://github.com/anolilab/workflows/commit/fcad68fafca24ce6401baf403f4bed2b47629e73))
+
 ## [26.1.3](https://github.com/anolilab/workflows/compare/v26.1.2...v26.1.3) (2026-12-30)
 
 ### Bug Fixes
