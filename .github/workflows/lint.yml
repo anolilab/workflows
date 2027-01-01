@@ -165,7 +165,7 @@ jobs:
 
             - name: "Setup resources and environment"
               id: "setup"
-              uses: "anolilab/workflows/step/node@253eede9bf0602a89f9ad137fcaacf24c3853419" # v26.1.1
+              uses: "anolilab/workflows/step/node@a6f8280e6147c74839df10d2cd9927312032cf47" # v26.1.2
               with:
                   node-version: "${{ inputs.node_version || '22' }}"
                   install-node-gyp: "true"
@@ -219,7 +219,7 @@ jobs:
 
             - name: "Setup resources and environment"
               id: "setup"
-              uses: "anolilab/workflows/step/node@253eede9bf0602a89f9ad137fcaacf24c3853419" # v26.1.1
+              uses: "anolilab/workflows/step/node@a6f8280e6147c74839df10d2cd9927312032cf47" # v26.1.2
               with:
                   node-version: "${{ inputs.node_version || '22' }}"
                   install-node-gyp: "true"
@@ -289,7 +289,7 @@ jobs:
                   EMAIL: "github-actions[bot]@users.noreply.github.com"
 
             - name: "arbitre"
-              uses: "jdx/arbitre@e96132ce6c8d7f0053b56b652f86d8b5ae3e8ef5" # v3.1.0
+              uses: "jdx/arbitre@5af0583c9b2d2fa84da88c0fa459e941abdee12b" # v3.2.0
               with:
                   profile: "${{ inputs.actionlint_profile || 'correctness' }}"
 
