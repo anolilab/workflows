@@ -8,9 +8,9 @@
     },
     "devDependencies": {
         "@anolilab/commitlint-config": "^11.0.0",
-        "@anolilab/lint-staged-config": "^14.0.0",
-        "@anolilab/prettier-config": "^11.0.0",
-        "@anolilab/semantic-release-preset": "^13.4.43",
+        "@anolilab/lint-staged-config": "^14.0.1",
+        "@anolilab/prettier-config": "^11.0.1",
+        "@anolilab/semantic-release-preset": "^13.4.45",
         "@commitlint/cli": "^21.3.0",
         "@commitlint/config-conventional": "^21.3.0",
         "conventional-changelog-conventionalcommits": "9.3.1",
